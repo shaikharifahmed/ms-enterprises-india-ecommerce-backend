@@ -61,4 +61,10 @@ router.delete("/users/:id", (req, res) => {
   });
 });
 
+router.get("/test", (req, res) => {
+    res.json({
+        message: "User API feature branch is working"
+    });
+});
+
 module.exports = router;
